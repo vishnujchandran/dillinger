@@ -1,0 +1,26 @@
+{
+  "digest": "sha256:d25c411bff654f2d4f44b6088f0c8cc4a985863e197ae8beccae421a2f018d7c",
+  "inputs": {
+    "symbolHash": "sha256:524cad51ad1f94c9cb28daaa02972a1bf366969542b460db5e918f8160ca4dc8",
+    "themeColor": "#373d49",
+    "name": "Dillinger",
+    "subtitle": "Local-first Markdown editor with a live preview.",
+    "iconStyle": "glass"
+  },
+  "generator": {
+    "id": "holm app identity generate",
+    "version": "0.325.0",
+    "dependencies": {}
+  },
+  "outputs": {
+    "web/apple-touch-icon.png": "sha256:ba1e81df837617135828dfc48a2118a6b710968b67462649ced09cad3ca0fd11",
+    "web/favicon.ico": "sha256:74b47d3ac5bbd99c540206c37e7be613e60681288e5ed38b39f2b764c7c27e17",
+    "web/favicon.png": "sha256:2fcaa645bbf21198fd2622abc7fa530f85c66cc69fd5d3f9e794aebd4195069d",
+    "web/favicon.svg": "sha256:d15f6f715ee63f4aa5f766d41d096862b853d0509e48399c0fd6aeacee5cafef",
+    "web/icon-192.png": "sha256:167a1ad4165ce435465c8a3644f8b5cddcb1dabe3cf2ea454e44d5f97abc4c11",
+    "web/icon-512.png": "sha256:18a21d4cb0761804338759821a94bc2dd4ab396890e3c37db219ffbfe72ca931",
+    "web/icon-maskable-512.png": "sha256:2509afd8b7f2cb51f9128a336a3d193700e75731371de6d50543c527c1a0133a",
+    "web/manifest.webmanifest": "sha256:14ea77cd3cfe65c116416119b294068b61ed59532c4d4b5c22241aaf761d8d50",
+    "web/social_preview.png": "sha256:b361754f79356cdb531448817b685afcdd39cd633ef28f75f01b08b24b8e0bb2"
+  }
+}
